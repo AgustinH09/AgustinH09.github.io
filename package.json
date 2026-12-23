@@ -24,6 +24,6 @@
     "vite": "^8.4.4"
   },
   "dependencies": {
-    "@chenglou/pretext": "^0.0.6"
+    "@chenglou/pretext": "^1.0.0"
   }
 }
