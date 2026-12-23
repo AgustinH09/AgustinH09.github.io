@@ -3,24 +3,24 @@ updates:
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+    groups:
+      codeql:
+        patterns:
+          - "github/codeql-action/*"
+      github-actions:
+        patterns:
+          - "*"
+        exclude-patterns:
+          - "github/codeql-action/*"
 
   - package-ecosystem: "pre-commit"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
 
   - package-ecosystem: "npm"
-    directory: "/dot_config/nvim/dot_snippets"
+    directory: "/"
     schedule:
-      interval: "daily"
-
-  - package-ecosystem: "npm"
-    directory: "/dot_config/nvim/snippets"
-    schedule:
-      interval: "daily"
-
-  - package-ecosystem: "bundler"
-    directory: "/dot_config/nvim/dot_ruby-lsp"
-    schedule:
-      interval: "daily"
+      interval: "weekly"
+    open-pull-requests-limit: 5
