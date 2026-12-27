@@ -21,7 +21,7 @@
   "homepage": "https://agustinh09.github.io",
   "devDependencies": {
     "typescript": "^7.1.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "dependencies": {
     "@chenglou/pretext": "^1.0.0"
